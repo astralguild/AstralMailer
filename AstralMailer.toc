@@ -1,8 +1,8 @@
-## Interface: 120007
+## Interface: 120007, 120105
 ## Title: Astral |cffffffffMailer|r
 ## Notes: Sends items to specified target with rarity option
 ## Author: Soyung, Khazak
-## Version: 1.33
+## Version: 1.34
 ## Category-enUS: |cffFF0000Astral|r Addons
 ## X-Curse-Project-ID: 634319
 ## X-Wago-ID: xZKxgp6k
